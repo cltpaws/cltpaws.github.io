@@ -48,6 +48,6 @@ The site is at <https://cltpaws.github.io> until the domain moves from Squarespa
 
 Old Squarespace addresses such as `/ourservices` redirect to the matching section. They are in `redirects/`.
 
-## License
+## Copyright
 
-The code is available under the [MIT License](LICENSE). The PAWS name, logo, writing, and photos aren't covered by it and belong to Greater Charlotte Pamper And Walk Sitters or their respective owners. The fonts keep their own license, listed in the same file.
+© 2026 Greater Charlotte Pamper And Walk Sitters. All rights reserved. This repository is public so that GitHub can host the website, but its contents aren't offered for reuse. See [LICENSE](LICENSE), which also lists the fonts and other third-party work that keep their own terms.
