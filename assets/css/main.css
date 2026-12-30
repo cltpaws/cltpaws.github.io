@@ -36,8 +36,16 @@ section{padding-block:clamp(4rem,9vw,7rem)}
 .btn{display:inline-block;background:var(--amber);color:var(--navy);border:3px solid var(--navy);border-radius:999px;padding:.75rem 1.5rem .65rem;font:700 1.1rem/1.2 var(--display);text-decoration:none;box-shadow:0 5px 0 var(--navy);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--navy)}
 .btn:active{transform:translateY(5px);box-shadow:none}
+.btn-icon{display:inline-flex;align-items:center;gap:.6rem}
+.btn-icon svg{flex:none;width:1.5rem;height:1.5rem;margin-top:-.15rem}
 .btn-ghost{background:var(--white)}
 .actions{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* Paw with heart and side lines, after the flyer */
+.paw-divider{display:flex;justify-content:center;align-items:center;gap:1rem}
+.paw-divider .paw{width:5.4rem;height:5.4rem;fill:var(--navy);transform:rotate(-6deg)}
+.paw-divider .swash{width:clamp(4.5rem,12vw,8rem);fill:none;stroke:var(--navy);stroke-width:4;stroke-linecap:round}
+h1+.paw-divider,h2+.paw-divider{margin-top:1.2rem}
 
 /* Header */
 .site-header{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:3px solid var(--navy)}
@@ -90,11 +98,11 @@ h1 .brush{margin:.08em 0 .12em -.12em}
 .person h3{font-size:2rem;margin-top:1.3rem}
 .role{font-weight:800;margin-bottom:.6rem}
 .promise{display:flex;gap:1.6rem;align-items:center;background:var(--pink);border:3px solid var(--navy);border-radius:28px;padding:1.6rem 2rem;margin-top:3.5rem;font-size:1.25rem;line-height:1.5}
-.promise svg{flex:none;width:4rem;height:3.7rem;transform:rotate(-10deg)}
+.promise svg{--heart:var(--pink);flex:none;width:5rem;height:5rem;fill:var(--navy);transform:rotate(-12deg)}
 
 /* Gallery */
 .gallery{background:var(--amber)}
-.photos{display:grid;grid-template-columns:repeat(5,1fr);gap:1.6rem 1.2rem;margin-top:3rem}
+.photos{display:grid;grid-template-columns:repeat(5,1fr);gap:1.6rem 1.2rem;margin-top:1.8rem}
 .photos figure{height:100%;background:var(--white);padding:.7rem .7rem .5rem;border-radius:6px;box-shadow:0 3px 10px rgb(18 41 75/.25);transition:transform .25s}
 .photos li:nth-child(3n+1) figure{transform:rotate(-2.2deg)}
 .photos li:nth-child(3n+2) figure{transform:rotate(1.6deg)}
@@ -116,13 +124,15 @@ h1 .brush{margin:.08em 0 .12em -.12em}
 .foot img{width:120px;background:var(--cream);border-radius:24px;padding:.6rem}
 .foot a{display:inline-block;padding:.15rem 0;overflow-wrap:anywhere}
 .foot a:hover{color:var(--amber)}
+.foot .social a{display:flex;align-items:center;gap:.6rem;width:fit-content;padding:.3rem 0;text-decoration:none}
+.social svg{flex:none;width:1.6rem;height:1.6rem}
+.social span{text-decoration:underline}
 .foot :focus-visible{outline-color:var(--amber)}
 
 /* 404 */
 .lost{text-align:center;min-height:60vh}
 .lost h1 .brush{margin:0}
 .lost p{margin:1.4rem 0 2rem;font-size:1.25rem}
-.lost-paw{width:6rem;height:6rem;fill:var(--blue);transform:rotate(-16deg);margin-bottom:1rem}
 
 @media (max-width:960px){
   .cards{grid-template-columns:1fr;max-width:34rem;margin-inline:auto}

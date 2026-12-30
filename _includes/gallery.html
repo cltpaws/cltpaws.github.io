@@ -1,6 +1,7 @@
 <section id="gallery" class="gallery">
   <div class="wrap">
     <h2>Recent visits with beloved clients</h2>
+    {% include paw-divider.html %}
     <ul class="photos">
       {% for g in site.data.gallery %}
       <li>
@@ -11,6 +12,6 @@
       </li>
       {% endfor %}
     </ul>
-    <p class="more"><a class="btn" href="{{ site.instagram }}">See more on Instagram</a></p>
+    <p class="more"><a class="btn btn-icon" href="{{ site.instagram }}"><svg aria-hidden="true"><use href="#instagram"/></svg>See more on Instagram</a></p>
   </div>
 </section>
