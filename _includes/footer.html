@@ -2,9 +2,8 @@
   {% include skyline.html %}
   <div class="foot">
     <div class="wrap foot-grid">
-      <img src="{{ '/assets/img/logo.png' | relative_url }}" width="320" height="370" loading="lazy" alt="Greater Charlotte PAWS logo">
       <p>{{ site.title }}<br>Charlotte, NC</p>
-      <p><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p><a href="sms:{{ site.phone_link }}">Text {{ site.phone }}</a><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       <p class="social">
         <a href="{{ site.instagram }}"><svg aria-hidden="true"><use href="#instagram"/></svg><span>Instagram</span></a>
         <a href="{{ site.facebook }}"><svg aria-hidden="true"><use href="#facebook"/></svg><span>Facebook</span></a>

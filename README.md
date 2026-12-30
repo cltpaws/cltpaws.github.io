@@ -24,7 +24,7 @@ Then open <http://localhost:4000>.
 | Services and prices | `_data/services.yml` |
 | Carey and Alex's bios | `_data/team.yml` |
 | Gallery photos | `_data/gallery.yml`, with the images in `assets/img/pets` |
-| Colors | the top of `assets/css/main.css` |
+| Colors, light and dark | the top of `assets/css/main.css` |
 
 Resize new photos to about 720px wide and remove their location data before adding them. This repository is public.
 
