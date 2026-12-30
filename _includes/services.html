@@ -1,20 +1,20 @@
-<section id="services" class="services">
-  <div class="wrap">
-    <h2>Services and <span class="brush">pricing</span></h2>
-    <div class="cards">
+<section id="services">
+  <div class="wrap split">
+    <div class="side">
+      <h2>Services and pricing</h2>
+      <img src="{{ '/assets/img/pets/walk.jpg' | relative_url }}" width="900" height="1200" loading="lazy" alt="Tan and white dog looking up at the camera on a sunny walk">
+    </div>
+    <div class="menu">
       {% for s in site.data.services %}
-      <article class="card">
-        <img src="{{ '/assets/img/pets/' | append: s.photo | relative_url }}" width="900" height="675" loading="lazy" style="object-position:{{ s.position | default: '50% 50%' }}" alt="{{ s.alt }}">
-        <div class="card-body">
-          <h3>{{ s.name }}</h3>
-          <p class="detail">{{ s.detail }}</p>
-          <ul class="prices">
-            {% for p in s.prices %}
-            <li><strong>{{ p.amount }}</strong> <span>{{ p.unit }} <small>{{ p.note }}</small></span></li>
-            {% endfor %}
-          </ul>
-          {% if s.footnote %}<p class="footnote">{{ s.footnote }}</p>{% endif %}
-        </div>
+      <article>
+        <h3>{{ s.name }}</h3>
+        <p class="detail">{{ s.detail }}</p>
+        <ul class="prices">
+          {% for p in s.prices %}
+          <li><strong>{{ p.amount }}</strong><span>{{ p.unit }}, {{ p.note }}</span></li>
+          {% endfor %}
+        </ul>
+        {% if s.footnote %}<p class="footnote">{{ s.footnote }}</p>{% endif %}
       </article>
       {% endfor %}
     </div>

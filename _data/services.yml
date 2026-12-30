@@ -1,9 +1,6 @@
-# Each service becomes one card in "Services & Pricing".
+# Each service is listed under "Services and pricing".
 - name: Walks
   detail: 20–30 minutes
-  photo: walk.jpg
-  position: 50% 42%
-  alt: Tan and white dog looking up at the camera on a sunny walk
   prices:
     - amount: $18
       unit: per visit
@@ -14,9 +11,6 @@
 
 - name: Overnight pet sitting
   detail: In your home
-  photo: overnight.jpg
-  position: 50% 12%
-  alt: Tan and white dog lounging on a cream bedspread
   prices:
     - amount: $60
       unit: per day
@@ -26,11 +20,8 @@
       note: each additional pet
   footnote: Per day charges are per calendar day, not per 24-hour period.
 
-- name: Yard poop cleanup
+- name: Yard cleanup
   detail: Added to a walk or overnight stay
-  photo: yard.jpg
-  position: 50% 45%
-  alt: White and tan dog rolling upside down in the grass
   prices:
     - amount: $10
       unit: per ½ hour

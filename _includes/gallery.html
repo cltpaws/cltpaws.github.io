@@ -1,17 +1,11 @@
-<section id="gallery" class="gallery">
+<section id="gallery">
   <div class="wrap">
     <h2>Recent visits with beloved clients</h2>
-    {% include paw-divider.html %}
     <ul class="photos">
       {% for g in site.data.gallery %}
-      <li>
-        <figure>
-          <img src="{{ '/assets/img/pets/' | append: g.photo | relative_url }}" width="720" height="720" loading="lazy" alt="{{ g.alt }}"{% if g.position %} style="object-position:{{ g.position }}"{% endif %}>
-          {% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}
-        </figure>
-      </li>
+      <li><img src="{{ '/assets/img/pets/' | append: g.photo | relative_url }}" width="720" height="720" loading="lazy" alt="{{ g.alt }}"></li>
       {% endfor %}
     </ul>
-    <p class="more"><a class="btn btn-icon" href="{{ site.instagram }}"><svg aria-hidden="true"><use href="#instagram"/></svg>See more on Instagram</a></p>
+    <p><a class="btn btn-icon" href="{{ site.instagram }}"><svg aria-hidden="true"><use href="#instagram"/></svg>See more on Instagram</a></p>
   </div>
 </section>
