@@ -1,9 +1,9 @@
-# Greater Charlotte Pamper And Walk Sitters
+# Greater Charlotte Pamper and Walk Sitters
 
 [![Website status](https://img.shields.io/website?url=https%3A%2F%2Fcltpaws.github.io&label=website)](https://cltpaws.github.io)
 [![Deploy](https://github.com/cltpaws/cltpaws.github.io/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/cltpaws/cltpaws.github.io/actions/workflows/pages.yml)
 
-The Greater Charlotte Pamper And Walk Sitters (PAWS) website, built with [Jekyll](https://jekyllrb.com/).
+The Greater Charlotte Pamper and Walk Sitters (PAWS) website, built with [Jekyll](https://jekyllrb.com/).
 
 ## Run it locally
 
@@ -50,4 +50,4 @@ Old Squarespace addresses such as `/ourservices` redirect to the matching sectio
 
 ## Copyright
 
-© 2026 Greater Charlotte Pamper And Walk Sitters. All rights reserved. This repository is public so that GitHub can host the website, but its contents aren't offered for reuse. See [LICENSE](LICENSE), which also lists the fonts and other third-party work that keep their own terms.
+© 2026 Greater Charlotte Pamper and Walk Sitters, LLC. All rights reserved. This repository is public so that GitHub can host the website, but its contents aren't offered for reuse. See [LICENSE](LICENSE), which also lists the fonts and other third-party work that keep their own terms.
