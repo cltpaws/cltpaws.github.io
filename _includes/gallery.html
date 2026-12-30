@@ -1,0 +1,16 @@
+<section id="gallery" class="gallery">
+  <div class="wrap">
+    <h2>Recent visits with beloved clients</h2>
+    <ul class="photos">
+      {% for g in site.data.gallery %}
+      <li>
+        <figure>
+          <img src="{{ '/assets/img/pets/' | append: g.photo | relative_url }}" width="720" height="720" loading="lazy" alt="{{ g.alt }}"{% if g.position %} style="object-position:{{ g.position }}"{% endif %}>
+          {% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}
+        </figure>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="more"><a class="btn" href="{{ site.instagram }}">See more on Instagram</a></p>
+  </div>
+</section>

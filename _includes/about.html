@@ -1,0 +1,20 @@
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>Meet your <span class="brush">pet people</span></h2>
+    <p class="intro">Founders and business partners Carey Nickels and Alex Wilson between them have over 15 years of animal care experience.</p>
+    <div class="team">
+      {% for t in site.data.team %}
+      <article class="person">
+        <img src="{{ '/assets/img/pets/' | append: t.photo | relative_url }}" width="1100" height="825" loading="lazy" style="object-position:{{ t.position }}" alt="{{ t.alt }}">
+        <h3>{{ t.name }}</h3>
+        <p class="role">Co-owner &amp; operator</p>
+        <p>{{ t.bio }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="promise">
+      <svg aria-hidden="true"><use href="#heart"/></svg>
+      <span>Both believe that all animals in their care should be treated like their own. They promise that they, and all sitters who work with GCPAWS, will provide quality, attentive service to both your animals and home.</span>
+    </p>
+  </div>
+</section>

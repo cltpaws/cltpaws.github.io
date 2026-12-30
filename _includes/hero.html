@@ -1,0 +1,23 @@
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>
+        <span class="line">Greater Charlotte</span>
+        <span class="line brush">Pamper And Walk</span>
+        <span class="line">Sitters</span>
+      </h1>
+      <p class="lede">{{ site.motto }}.</p>
+      <div class="actions">
+        <a class="btn" href="tel:{{ site.phone_link }}">Call {{ site.phone }}</a>
+        <a class="btn btn-ghost" href="#services">See services &amp; pricing</a>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <svg class="rays" aria-hidden="true"><use href="#rays"/></svg>
+      <img class="hero-main" src="{{ '/assets/img/pets/husky.jpg' | relative_url }}" width="1000" height="1000" fetchpriority="high" alt="Smiling black and white husky with blue eyes">
+      <img class="hero-small" src="{{ '/assets/img/pets/dog-and-cat.jpg' | relative_url }}" width="900" height="1200" alt="Gray and white dog sitting beside a gray and white cat">
+      <svg class="heart" aria-hidden="true"><use href="#heart"/></svg>
+    </div>
+  </div>
+  <p class="area wrap"><span><svg aria-hidden="true"><use href="#paw"/></svg>{{ site.service_area }}<svg aria-hidden="true"><use href="#paw"/></svg></span></p>
+</section>

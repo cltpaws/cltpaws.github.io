@@ -1,0 +1,30 @@
+# Business details: change them here and they update everywhere on the site.
+title: Greater Charlotte Pamper And Walk Sitters
+short_name: Greater Charlotte PAWS
+tagline: Dog walking and pet sitting in Charlotte, NC
+description: >-
+  Dog walking, overnight in-home pet sitting and yard cleanup in Cotswold and
+  surrounding Charlotte neighborhoods. Committed to treating your pets as if
+  they were our own.
+motto: Committed to treating your pets as if they were our own
+service_area: Serving Cotswold and surrounding Charlotte neighborhoods
+
+phone: (704) 566-3634
+phone_link: "+17045663634"
+email: pamperandwalk@gmail.com
+instagram: https://www.instagram.com/cltpaws/
+facebook: https://www.facebook.com/GCPAWS
+
+# Build settings
+url: https://www.cltpaws.com
+lang: en
+timezone: America/New_York
+image: /assets/img/pets/dog-and-cat.jpg
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

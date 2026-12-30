@@ -1,0 +1,31 @@
+# Photos live in assets/img/pets. "caption" and "position" are optional.
+- photo: too-close.jpg
+  alt: Scruffy brown dog with its nose right up to the camera
+  caption: Is this too close?
+- photo: orange-cat.jpg
+  alt: Orange tabby cat standing on a sunny wood floor
+  caption: Found the sunny spot
+- photo: rainy-walk.jpg
+  alt: Tan and white dog squinting on a rainy driveway
+  caption: Not a fan of rain
+- photo: lily.jpg
+  alt: Curly cream-colored dog in the shade
+  caption: Lovely Lily
+- photo: cozy-cat.jpg
+  alt: Pale tan cat curled up in a cozy hiding spot
+  caption: Secret hideout
+- photo: chin-scratch.jpg
+  alt: Dog with closed eyes enjoying a head scratch
+  caption: Right there, please
+- photo: neighborhood-watch.jpg
+  alt: Brown dog with one ear up, sitting on the back of a couch by the window
+  caption: Neighborhood watch
+- photo: table-cat.jpg
+  alt: Gray and white cat stepping out from under a table
+  caption: Just passing through
+- photo: deck-dog.jpg
+  alt: Small scruffy dog standing on a wooden deck
+  caption: Deck duty
+- photo: porch-cat.jpg
+  alt: Gray and white cat stretched out on a porch
+  caption: Porch patrol
