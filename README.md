@@ -1,8 +1,13 @@
-# cltpaws.github.io
+# Greater Charlotte Pamper and Walk Sitters
 
-Greater Charlotte Pamper And Walk Sitters website, built with [Jekyll](https://jekyllrb.com/).
+[![Website status](https://img.shields.io/website?url=https%3A%2F%2Fcltpaws.github.io&label=website)](https://cltpaws.github.io)
+[![Deploy](https://github.com/cltpaws/cltpaws.github.io/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/cltpaws/cltpaws.github.io/actions/workflows/pages.yml)
+
+The Greater Charlotte Pamper and Walk Sitters (PAWS) website, built with [Jekyll](https://jekyllrb.com/).
 
 ## Run it locally
+
+Requires the Ruby version in `.ruby-version`.
 
 ```bash
 bundle install
@@ -23,11 +28,26 @@ Then open <http://localhost:4000>.
 
 Resize new photos to about 720px wide and remove their location data before adding them. This repository is public.
 
+## Publish a change
+
+Changes to `main` go through a pull request. `.github/workflows/test-build.yml` builds the site and checks that every internal link, image, and section link works, and it must pass before merging. To run the same checks yourself:
+
+```bash
+bundle exec jekyll build --strict_front_matter
+python3 scripts/check_site.py _site
+```
+
+Merging runs `.github/workflows/pages.yml`, which publishes the site a minute or so later.
+
 ## Launch
 
-1. In the repository's **Settings > Pages**, set the source to **GitHub Actions**.
-2. Push to `main`. The site publishes to <https://cltpaws.github.io>.
-3. To move the domain, enter `www.cltpaws.com` as the custom domain in the same settings, then update the DNS records at DNSimple.
-4. Cancel Squarespace only after the new site is live on the domain.
+The site is at <https://cltpaws.github.io> until the domain moves from Squarespace.
+
+1. In the repository's **Settings > Pages**, enter `www.cltpaws.com` as the custom domain, then update the DNS records at DNSimple.
+2. Cancel Squarespace only after the new site is live on the domain.
 
 Old Squarespace addresses such as `/ourservices` redirect to the matching section. They are in `redirects/`.
+
+## Copyright
+
+© 2026 Greater Charlotte Pamper and Walk Sitters, LLC. All rights reserved. This repository is public so that GitHub can host the website, but its contents aren't offered for reuse. See [LICENSE](LICENSE), which also lists the fonts and other third-party work that keep their own terms.

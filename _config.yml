@@ -1,5 +1,5 @@
 # Business details: change them here and they update everywhere on the site.
-title: Greater Charlotte Pamper And Walk Sitters
+title: Greater Charlotte Pamper and Walk Sitters
 short_name: Greater Charlotte PAWS
 tagline: Dog walking and pet sitting in Charlotte, NC
 description: >-
@@ -25,6 +25,8 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
+  - LICENSE
+  - scripts/
   - Gemfile
   - Gemfile.lock
   - vendor/
