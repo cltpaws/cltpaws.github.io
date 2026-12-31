@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "site",
-      "runtimeExecutable": "bundle",
-      "runtimeArgs": ["exec", "jekyll", "serve", "--port", "4000"],
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "PATH=/opt/homebrew/opt/ruby@4.0/bin:$PATH exec bundle exec jekyll serve --port 4000"],
       "port": 4000
     }
   ]
