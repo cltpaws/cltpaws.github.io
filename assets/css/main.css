@@ -105,5 +105,5 @@ h3{font-weight:600;font-size:1.65rem}
 .lost{text-align:center;padding-block:clamp(4rem,12vw,8rem)}
 .lost svg{--heart:var(--bg)}
 .lost p{margin:1.2rem 0 2rem}
-@media (max-width:860px){.split,.person,.person:nth-of-type(even){grid-template-columns:1fr}.person:nth-of-type(even)>img{order:0}.side img{aspect-ratio:3/2}.person{gap:1.3rem}}
+@media (max-width:860px){.split,.person,.person:nth-of-type(even){grid-template-columns:1fr}.person:nth-of-type(even)>img{order:0}.side img{aspect-ratio:4/3}.person{gap:1.3rem}}
 @media (max-width:760px){.hero{grid-template-columns:1fr}.hero-copy{padding:2.6rem 1.25rem}.hero img{min-height:0;aspect-ratio:1}.photos{grid-template-columns:1fr 1fr}.photos li:nth-child(7){grid-column:span 2}}
