@@ -1,0 +1,110 @@
+---
+layout: default
+title: Work with us
+description: >-
+  Walk dogs and care for pets in their own homes across the greater Charlotte
+  area with Greater Charlotte PAWS, a small local team.
+permalink: /join/
+image: /assets/img/pets/walk.jpg
+---
+{%- comment -%} Opens an email with the questions already filled in. {%- endcomment -%}
+{%- capture email_body -%}
+Hi Carey and Alex,
+
+My name:
+My phone number:
+The part of Charlotte I live in:
+Days and times I'm usually free:
+Walks, overnight stays, or both:
+My experience with animals:
+{%- endcapture -%}
+{%- capture email_link -%}mailto:{{ site.email }}?subject={{ "I'd like to work with PAWS" | uri_escape }}&amp;body={{ email_body | uri_escape | replace: "%0A", "%0D%0A" }}{%- endcapture -%}
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Care for Charlotte’s pets with us</h1>
+    <p class="lede">{{ site.short_name }} is a small, local team. If you love animals and people can count on you, we’d like to meet you.</p>
+    <div class="actions">
+      <a class="btn" href="{{ email_link }}">Email us about yourself</a>
+      <a class="btn btn-line" href="sms:{{ site.phone_link }}">Text {{ site.phone }}</a>
+    </div>
+  </div>
+  <img src="{{ '/assets/img/pets/walk.jpg' | relative_url }}" width="900" height="1200" fetchpriority="high" alt="Brown and white dog with big ears looking up, ready for a walk">
+</section>
+
+<section id="work">
+  <div class="wrap split">
+    <div class="side">
+      <h2>What you’d do</h2>
+      <img src="{{ '/assets/img/pets/dog-and-cat.jpg' | relative_url }}" width="900" height="1200" loading="lazy" alt="Gray dog and a gray and white cat sitting side by side on a rug">
+    </div>
+    <div class="menu">
+      <article>
+        <h3>Walk dogs</h3>
+        <p>Visits last 20–30 minutes. Some homes have one dog, and some have several.</p>
+      </article>
+      <article>
+        <h3>Stay overnight</h3>
+        <p>Look after pets in their own home while their family is away, and take good care of the home too.</p>
+      </article>
+      <article>
+        <h3>Clean up yards</h3>
+        <p>Some clients add yard cleanup to a walk or an overnight stay.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="fit" class="tint">
+  <div class="wrap columns">
+    <div>
+      <h2>You’d fit in if you</h2>
+      <ul class="ticks">
+        <li>Treat every animal as if it were your own</li>
+        <li>Show up when you said you would</li>
+        <li>Are calm with shy, old and excitable pets</li>
+        <li>Respect people’s homes and privacy</li>
+        <li>Tell us right away when something seems off</li>
+      </ul>
+    </div>
+    <div>
+      <h2>You’d work with Carey and Alex</h2>
+      <p class="intro">PAWS isn’t an app. You’d know the two people who run it, and between them they have over 15 years of animal care experience.</p>
+      <p class="intro"><a href="{{ '/' | relative_url }}#about">Read more about them</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <h2>How to join</h2>
+    <ol class="steps">
+      <li><h3>Say hello</h3><p>Email or text us. Tell us where you live, when you’re free and what animals you’ve cared for.</p></li>
+      <li><h3>Meet us</h3><p>Talk with Carey and Alex about the work, and ask us anything.</p></li>
+      <li><h3>Meet the pets</h3><p>Get to know the animals and their routines before you look after them.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="questions" class="tint">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <dl class="faq">
+      <div><dt>How much does it pay?</dt><dd><mark>Carey and Alex to answer</mark></dd></div>
+      <div><dt>Can I choose my own schedule?</dt><dd><mark>Carey and Alex to answer</mark></dd></div>
+      <div><dt>Do I need experience?</dt><dd><mark>Carey and Alex to answer</mark></dd></div>
+      <div><dt>Is there a minimum age or a background check?</dt><dd><mark>Carey and Alex to answer</mark></dd></div>
+      <div><dt>Where would I work?</dt><dd>Across the greater Charlotte area. Tell us which part you live in when you write.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Tell us about yourself</h2>
+    <p class="intro">The email button starts a message with a few questions for you to fill in.</p>
+    <div class="actions">
+      <a class="btn" href="{{ email_link }}">Email us about yourself</a>
+      <a class="btn btn-line" href="sms:{{ site.phone_link }}">Text {{ site.phone }}</a>
+    </div>
+  </div>
+</section>
